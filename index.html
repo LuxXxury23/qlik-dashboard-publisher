@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Qlik Executive Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #f4f5f7;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <img id="dashboard"
+         alt="Qlik Dashboard">
+
+    <script>
+        const image = document.getElementById("dashboard");
+
+        image.src = "dashboard.png?v=" + Date.now();
+
+        setInterval(() => {
+            image.src = "dashboard.png?v=" + Date.now();
+        }, 60000);
+    </script>
+
+</body>
+</html>
